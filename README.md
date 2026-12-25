@@ -57,6 +57,8 @@ Full-stack restaurant platform with a dark, cinematic UI. Live menu served from 
 
 `Angular 19` `.NET 9` `MongoDB` `Tailwind CSS`
 
+[atesocakbasi.com](https://atesocakbasi.com)
+
 </td>
 </tr>
 <tr>
@@ -66,6 +68,8 @@ Full-stack restaurant platform with a dark, cinematic UI. Live menu served from 
 Premium luxury car rental platform. Vehicle comparison, booking flow, Google sign-in, and an ultra-luxury dark UI.
 
 `Angular 19` `.NET 9` `MongoDB` `Google OAuth`
+
+[moviqar.com](https://moviqar.com)
 
 </td>
 <td width="50%" valign="top">
@@ -87,6 +91,8 @@ Personal English vocabulary app. Save and organize words, review them with space
 
 `JavaScript` `Offline-first` `Spaced repetition`
 
+[whocab.com](https://whocab.com)
+
 </td>
 <td width="50%" valign="top">
 
@@ -95,7 +101,7 @@ Roguelite city-builder game: place buildings like inventory pieces to form adjac
 
 `Unity 6` `C#`
 
-[orbsiege.com](https://orbsiege.com) (coming soon)
+[orbsiege.com](https://orbsiege.com)
 
 </td>
 </tr>
