@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&duration=2500&pause=1000&color=9aa4ff&center=true&vCenter=true&width=640&lines=Modern+Web+Interfaces;Real-Time+Reservation+Systems;Performance+%26+Usability+Focused+Development" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&duration=2500&pause=1000&color=9aa4ff&center=true&vCenter=true&width=640&lines=Real-Time%2C+Multi-Tenant+SaaS+with+SignalR;Offline-First+Apps+That+Sync+Across+Devices;3D+Product+Customizers+with+Three.js;Unity+Games+That+Run+in+the+Browser" />
 </p>
 
 <br/>
