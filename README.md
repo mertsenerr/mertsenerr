@@ -3,80 +3,323 @@
 </p>
 
 <p align="center">
-  I build full-stack web applications with Angular, .NET and MongoDB,<br/>
-  from real-time business tools to websites for real businesses.
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&duration=2500&pause=1000&color=9aa4ff&center=true&vCenter=true&width=640&lines=Modern+Web+Interfaces;Real-Time+Reservation+Systems;Performance+%26+Usability+Focused+Development" />
 </p>
+
+---
+
+# 📌 About Me
+
+Hi! I’m **Mert Şener**, a passionate **Full Stack Developer** focused on building modern, scalable, and performance-oriented web applications.
+
+I enjoy creating visually polished interfaces, real-time systems, and seamless user experiences across both frontend and backend architectures.
+
+---
+
+## 🎓 Education
+
+- **Maltepe University**, Istanbul  
+  Associate Degree in Computer Programming  
+  *(50% Scholarship — GPA: 3.53)*
+
+- **Yaşar University**, Izmir  
+  Computer Engineering  
+  *(25% Scholarship — GPA: 2.73)*
+
+---
+
+## 💼 Experience
+
+### Frontend Intern — Pardon Mobile Technologies A.Ş.
+
+Worked on:
+- Modern responsive interfaces
+- Frontend optimization
+- UI/UX improvements
+- Component-based development
+
+---
+
+# 🌍 Languages
+
+<table>
+<tr>
+<td width="70" align="center">
+<img src="https://flagcdn.com/w80/tr.png" width="42"/>
+</td>
+<td>
+<b>Turkish</b> — Native (Anadil)
+</td>
+</tr>
+
+<tr>
+<td width="70" align="center">
+<img src="https://flagcdn.com/w80/gb.png" width="42"/>
+</td>
+<td>
+<b>English</b> — Fluent (B2–C1)
+</td>
+</tr>
+
+<tr>
+<td width="70" align="center">
+<img src="https://flagcdn.com/w80/es.png" width="42"/>
+</td>
+<td>
+<b>Spanish</b> — Beginner (A1–A2)
+</td>
+</tr>
+</table>
+
+---
+
+# 🧰 Tech Stack
+
+<h3 align="center">FRONTEND</h3>
+
+<table align="center">
+<tr>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="52"/><br/><br/>
+<b>JavaScript</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/typescript/3178C6" width="52"/><br/><br/>
+<b>TypeScript</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/react/61DAFB" width="52"/><br/><br/>
+<b>React</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/angular/DD0031" width="52"/><br/><br/>
+<b>Angular</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="52"/><br/><br/>
+<b>Tailwind CSS</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/sass/CC6699" width="52"/><br/><br/>
+<b>SCSS</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/css/1572B6" width="52"/><br/><br/>
+<b>CSS3</b>
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+<h3 align="center">BACKEND</h3>
+
+<table align="center">
+<tr>
+
+<td align="center" width="140" height="120">
+<img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="52"/><br/><br/>
+<b>Node.js</b>
+</td>
+
+<td align="center" width="140" height="120">
+<img src="https://cdn.simpleicons.org/express/FFFFFF" width="52"/><br/><br/>
+<b>Express</b>
+</td>
+
+<td align="center" width="140" height="120">
+<img src="https://cdn.simpleicons.org/dotnet/512BD4" width="52"/><br/><br/>
+<b>.NET Core</b>
+</td>
+
+<td align="center" width="140" height="120">
+<img src="https://cdn.simpleicons.org/firebase/FFCA28" width="52"/><br/><br/>
+<b>Firebase</b>
+</td>
+
+<td align="center" width="140" height="120">
+<img src="https://cdn.simpleicons.org/mongodb/47A248" width="52"/><br/><br/>
+<b>MongoDB</b>
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+<h3 align="center">TOOLS & SERVICES</h3>
+
+<table align="center">
+<tr>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/git/F05032" width="52"/><br/><br/>
+<b>Git</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/github/FFFFFF" width="52"/><br/><br/>
+<b>GitHub</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="52"/><br/><br/>
+<b>Vercel</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/docker/2496ED" width="52"/><br/><br/>
+<b>Docker</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/cloudflare/F38020" width="52"/><br/><br/>
+<b>Cloudflare</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/render/46E3B7" width="52"/><br/><br/>
+<b>Render</b>
+</td>
+
+<td align="center" width="120" height="120">
+<img src="https://cdn.simpleicons.org/resend/FFFFFF" width="52"/><br/><br/>
+<b>Resend</b>
+</td>
+
+</tr>
+</table>
+
+---
+
+# 🌟 Featured Projects
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🔄 SynCompare
+
+Multi-tenant (firm-based) B2B comparison and synchronization platform. Real-time cell locking with SignalR, JWT refresh stream, and multi-tenant authentication with email verification.
+
+`Angular 19` · `.NET 9` · `MongoDB` · `SignalR`
+
+<a href="https://github.com/mertsenerr/syncompare">
+<img src="https://img.shields.io/badge/View%20Repository-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🍽️ Ateş Ocakbaşı
+
+Real-time booking and table management system with branch-based menus, mega dropdown navigation, Leaflet maps, and GSAP animations.
+
+`Angular 19` · `SCSS` · `GSAP` · `Leaflet`
+
+<a href="https://github.com/mertsenerr/atesocakbasi">
+<img src="https://img.shields.io/badge/View%20Repository-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 🚗 Moviqar
+
+Premium luxury car rental platform built with Angular 19 & .NET Core 9. Features elegant dark theme, vehicle comparison, booking system, and MongoDB backend. Ultra-luxury UI inspired by Bentley & Rolls-Royce.
+
+`Angular 19` · `.NET Core 9` · `MongoDB` · `Google OAuth`
+
+<a href="https://github.com/mertsenerr/moviqar">
+<img src="https://img.shields.io/badge/View%20Repository-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 📊 ADS Danışmanlık
+
+Corporate web platform for a consulting firm, offering Turkish/English language switching.
+
+`Angular` · `TypeScript` · `SCSS`
+
+<a href="https://github.com/mertsenerr/ads">
+<img src="https://img.shields.io/badge/View%20Repository-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+</table>
+
+---
+
+# 📈 GitHub Stats
+
+<br/>
+
+<div align="center">
+
+![Trophies](https://github-trophies.vercel.app/?username=mertsenerr&theme=tokyonight&no-frame=true&margin-w=10&margin-h=10&row=1&column=7&v=3)
+
+</div>
+
+---
+
+# 📬 Contact
 
 <p align="center">
-  <a href="https://www.mertsener.com"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge"/></a>
-  <a href="https://linkedin.com/in/merrtsener"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:merrtsn20@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+✨ Feel free to reach out for collaborations, freelance work, or just to say hi!
 </p>
 
-<br/>
+<table align="center">
+<tr>
 
-### About
+<td align="center" width="80">
+<a href="mailto:merrtsnr20@gmail.com">
+<img src="https://img.icons8.com/fluency/64/gmail-new.png" width="48"/>
+</a>
+</td>
 
-I am a full stack developer focused on Angular on the frontend and .NET Core with MongoDB on the backend. I have shipped real-time collaborative tools, multi-tenant SaaS and production websites for clients, handling everything from interface design to APIs, authentication and deployment.
+<td align="center" width="80">
+<a href="https://linkedin.com/in/merrtsener">
+<img src="https://img.icons8.com/fluency/64/linkedin.png" width="48"/>
+</a>
+</td>
 
-I am open to full-time full stack and frontend roles.
+<td align="center" width="80">
+<a href="https://github.com/mertsenerr">
+<img src="https://img.icons8.com/fluency/64/github.png" width="48"/>
+</a>
+</td>
 
-<br/>
+<td align="center" width="80">
+<a href="https://instagram.com/merrtsener">
+<img src="https://img.icons8.com/fluency/64/instagram-new.png" width="48"/>
+</a>
+</td>
 
-### Projects
+<td align="center" width="80">
+<a href="https://x.com/merrtsener">
+<img src="https://img.icons8.com/fluency/64/twitterx.png" width="48"/>
+</a>
+</td>
 
-The source code is private, and I am happy to walk through any project live in an interview.
-
-#### SynCompare
-A live, multi-user platform for reconciling stock counts. Count teams work on the same table at the same time with per-cell locking, so they can move on to the next store instead of waiting. It includes refresh-token rotation, two-factor authentication with passkeys, multi-tenant roles, Excel import and an audit log.
-
-Angular, .NET 9, MongoDB Atlas, SignalR  
-[syncompare.com](https://syncompare.com)
-
-#### Ateş Ocakbaşı
-A full-stack restaurant platform built for a real restaurant, with a live menu served from the API, a reservation system and a calm, cinematic dark design.
-
-Angular, .NET 9, MongoDB, Tailwind CSS  
-[atesocakbasi.com](https://atesocakbasi.com)
-
-#### Moviqar
-A premium car rental platform with vehicle comparison, a booking flow and Google sign-in, wrapped in an elegant luxury interface.
-
-Angular, .NET 9, MongoDB  
-[moviqar.com](https://moviqar.com)
-
-#### ADS
-A bilingual corporate platform for an inventory audit and stocktaking company, with contact and career forms connected to the backend.
-
-Angular, TypeScript, Node.js  
-[adsdanismanlik.com.tr](https://adsdanismanlik.com.tr)
-
-#### Whocab
-A personal English vocabulary app for saving and reviewing words with spaced repetition. It syncs across devices and works offline.
-
-JavaScript  
-[whocab.com](https://whocab.com)
-
-#### OrbSiege
-A roguelite city-builder game developed with a small team, where you arrange buildings into combos, choose upgrade cards and grow a persistent mothership.
-
-Unity, C#  
-[orbsiege.com](https://orbsiege.com)
-
-<br/>
-
-### Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,react,tailwind,sass,dotnet,cs,nodejs,mongodb,firebase,git,docker,vercel,cloudflare,unity&perline=8" />
-</p>
-
-<br/>
-
-### Background
-
-I worked as a Frontend Intern at Pardon Mobile Technologies, building responsive, component-based interfaces and improving frontend performance.
-
-I studied Computer Engineering at Yaşar University in Izmir on a 25% scholarship, and earned an Associate Degree in Computer Programming from Maltepe University in Istanbul on a 50% scholarship with a 3.53 GPA.
-
-I speak Turkish natively, English at a fluent level and some Spanish.
+</tr>
+</table>
