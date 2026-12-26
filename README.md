@@ -96,7 +96,7 @@ Worked on:
 
 <p align="center">
 <a href="https://orbsiege.com"><img src="assets/projects/orbsiege.svg" width="410" alt="OrbSiege: Roguelite city-builder and base-defense game made with a small team. Combine buildings, draft upgrade cards, hold the wall and grow a persistent mothership. Also runs in the browser through WebGL. (Unity 6, C#, URP, WebGL)"/></a>
-<a href="https://syncompare.com"><img src="assets/projects/syncompare.svg" width="410" alt="SynCompare: Live, multi-tenant stock-count reconciliation platform. Per-cell locking over SignalR, in-app video calls with WebRTC, passkey sign-in, audit logs and an interface in 8 languages. (Angular 21, .NET 9, MongoDB, SignalR)"/></a>
+<a href="https://syncompare.com"><img src="assets/projects/syncompare-live.svg" width="410" alt="SynCompare: Live, multi-tenant stock-count reconciliation platform. Per-cell locking over SignalR, in-app video calls with WebRTC, passkey sign-in, audit logs and an interface in 8 languages. (Angular 21, .NET 9, MongoDB, SignalR)"/></a>
 </p>
 
 <p align="center">
