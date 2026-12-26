@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="256" viewBox="0 0 410 256" role="img" aria-label="🪐 OrbSiege">
+<title>🪐 OrbSiege</title>
+<style>.t{fill:#1f2328}.m{fill:#59636e}.c{fill:#818b98;fill-opacity:.12}@media (prefers-color-scheme:dark){.t{fill:#e6edf3}.m{fill:#9198a1}.c{fill:#656c76;fill-opacity:.35}}</style>
+<text class="t" x="12" y="28" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20" font-weight="600">🪐 OrbSiege</text>
+<text class="t" x="12" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">Roguelite city-builder and base-defense game</text>
+<text class="t" x="12" y="88" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">made with a small team. Combine buildings,</text>
+<text class="t" x="12" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">draft upgrade cards, hold the wall and grow a</text>
+<text class="t" x="12" y="136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">persistent mothership. Also runs in the</text>
+<text class="t" x="12" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">browser through WebGL.</text>
+<rect class="c" x="12.0" y="178" width="68.4" height="22" rx="6"/>
+<text class="t" x="46.2" y="193" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13">Unity 6</text>
+<circle class="m" cx="89.4" cy="189" r="1.6"/>
+<rect class="c" x="98.4" y="178" width="28.1" height="22" rx="6"/>
+<text class="t" x="112.5" y="193" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13">C#</text>
+<circle class="m" cx="135.5" cy="189" r="1.6"/>
+<rect class="c" x="144.5" y="178" width="36.2" height="22" rx="6"/>
+<text class="t" x="162.6" y="193" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13">URP</text>
+<circle class="m" cx="189.7" cy="189" r="1.6"/>
+<rect class="c" x="198.7" y="178" width="52.3" height="22" rx="6"/>
+<text class="t" x="224.9" y="193" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13">WebGL</text>
+<rect x="12" y="216" width="138" height="28" fill="#6C63FF"/>
+<g fill="none" stroke="#fff" stroke-width="1.4"><circle cx="31" cy="230" r="6.3"/><ellipse cx="31" cy="230" rx="2.8" ry="6.3"/><path d="M24.7 230h12.6"/></g>
+<text x="46" y="234" fill="#fff" font-family="Verdana,Geneva,'DejaVu Sans',sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">VISIT SITE</text>
+</svg>

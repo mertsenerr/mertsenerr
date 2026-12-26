@@ -95,13 +95,13 @@ Worked on:
 ### 🌟 Featured Projects
 
 <p align="center">
-<a href="https://github.com/mertsenerr/syncompare"><img src="assets/projects/syncompare.svg" width="410" alt="SynCompare: Multi-tenant (firm-based) B2B comparison and synchronization platform. Real-time cell locking with SignalR, JWT refresh stream, and multi-tenant authentication with email verification. (Angular 19, .NET 9, MongoDB, SignalR)"/></a>
-<a href="https://github.com/mertsenerr/atesocakbasi"><img src="assets/projects/atesocakbasi.svg" width="410" alt="Ateş Ocakbaşı: Real-time booking and table management system with branch-based menus, mega dropdown navigation, Leaflet maps, and GSAP animations. (Angular 19, SCSS, GSAP, Leaflet)"/></a>
+<a href="https://orbsiege.com"><img src="assets/projects/orbsiege.svg" width="410" alt="OrbSiege: Roguelite city-builder and base-defense game made with a small team. Combine buildings, draft upgrade cards, hold the wall and grow a persistent mothership. Also runs in the browser through WebGL. (Unity 6, C#, URP, WebGL)"/></a>
+<a href="https://syncompare.com"><img src="assets/projects/syncompare.svg" width="410" alt="SynCompare: Live, multi-tenant stock-count reconciliation platform. Per-cell locking over SignalR, in-app video calls with WebRTC, passkey sign-in, audit logs and an interface in 8 languages. (Angular 21, .NET 9, MongoDB, SignalR)"/></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/mertsenerr/moviqar"><img src="assets/projects/moviqar.svg" width="410" alt="Moviqar: Premium luxury car rental platform built with Angular 19 &amp; .NET Core 9. Features elegant dark theme, vehicle comparison, booking system, and MongoDB backend. Ultra-luxury UI inspired by Bentley &amp; Rolls-Royce. (Angular 19, .NET Core 9, MongoDB, Google OAuth)"/></a>
-<a href="https://github.com/mertsenerr/ads"><img src="assets/projects/ads.svg" width="410" alt="ADS Danışmanlık: Corporate web platform for a consulting firm, offering Turkish/English language switching. (Angular, TypeScript, SCSS)"/></a>
+<a href="https://whocab.com"><img src="assets/projects/whocab.svg" width="410" alt="Whocab: Offline-first English vocabulary app that syncs across devices. Spaced repetition, live word duels with friends, push notifications and an iOS build from the same codebase. (JavaScript, PHP, MySQL, PWA)"/></a>
+<img src="assets/projects/youandwear.svg" width="410" alt="youandwear: Fashion e-commerce platform with a 3D t-shirt designer: customers place their own artwork on a live model and see the same design in the cart. Includes a full admin panel. (PHP, MySQL, Three.js, JavaScript)"/>
 </p>
 
 <br/>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="232" viewBox="0 0 410 232" role="img" aria-label="👕 youandwear">
+<title>👕 youandwear</title>
+<style>.t{fill:#1f2328}.m{fill:#59636e}.c{fill:#818b98;fill-opacity:.12}@media (prefers-color-scheme:dark){.t{fill:#e6edf3}.m{fill:#9198a1}.c{fill:#656c76;fill-opacity:.35}}</style>
+<text class="t" x="12" y="28" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20" font-weight="600">👕 youandwear</text>
+<text class="t" x="12" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">Fashion e-commerce platform with a 3D t-shirt</text>
+<text class="t" x="12" y="88" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">designer: customers place their own artwork</text>
+<text class="t" x="12" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">on a live model and see the same design in</text>
+<text class="t" x="12" y="136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">the cart. Includes a full admin panel.</text>
+<rect class="c" x="12.0" y="154" width="36.2" height="22" rx="6"/>
+<text class="t" x="30.1" y="169" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13">PHP</text>
+<circle class="m" cx="57.2" cy="165" r="1.6"/>
+<rect class="c" x="66.2" y="154" width="52.3" height="22" rx="6"/>
+<text class="t" x="92.3" y="169" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13">MySQL</text>
+<circle class="m" cx="127.5" cy="165" r="1.6"/>
+<rect class="c" x="136.5" y="154" width="76.5" height="22" rx="6"/>
+<text class="t" x="174.7" y="169" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13">Three.js</text>
+<circle class="m" cx="222.0" cy="165" r="1.6"/>
+<rect class="c" x="231.0" y="154" width="92.6" height="22" rx="6"/>
+<text class="t" x="277.3" y="169" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13">JavaScript</text>
+<rect class="c" x="12" y="192" width="156" height="28"/><text class="m" x="90.7" y="210" text-anchor="middle" font-family="Verdana,Geneva,'DejaVu Sans',sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">IN DEVELOPMENT</text>
+</svg>
