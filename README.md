@@ -42,11 +42,11 @@ Worked on:
 
 ### 🌍 Languages
 
-<img src="https://flagcdn.com/w80/tr.png" width="24" alt="Turkish flag"/> &nbsp; <b>Turkish</b> — Native (Anadil)
+<img src="https://flagcdn.com/w80/tr.png" width="36" align="absmiddle" alt="Turkish flag"/> &nbsp; <b>Turkish</b> — Native (Anadil)
 
-<img src="https://flagcdn.com/w80/gb.png" width="24" alt="UK flag"/> &nbsp; <b>English</b> — Fluent (B2–C1)
+<img src="https://flagcdn.com/w80/gb.png" width="36" align="absmiddle" alt="UK flag"/> &nbsp; <b>English</b> — Fluent (B2–C1)
 
-<img src="https://flagcdn.com/w80/es.png" width="24" alt="Spanish flag"/> &nbsp; <b>Spanish</b> — Beginner (A1–A2)
+<img src="https://flagcdn.com/w80/es.png" width="36" align="absmiddle" alt="Spanish flag"/> &nbsp; <b>Spanish</b> — Beginner (A1–A2)
 
 <br/>
 
@@ -55,13 +55,13 @@ Worked on:
 <h4 align="center">FRONTEND</h4>
 
 <p align="center">
-<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="26" align="absmiddle" alt="JavaScript"/>&nbsp;JavaScript&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/typescript/3178C6" width="26" align="absmiddle" alt="TypeScript"/>&nbsp;TypeScript&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/react/61DAFB" width="26" align="absmiddle" alt="React"/>&nbsp;React&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/angular/DD0031" width="26" align="absmiddle" alt="Angular"/>&nbsp;Angular&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="26" align="absmiddle" alt="Tailwind CSS"/>&nbsp;Tailwind&nbsp;CSS&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/sass/CC6699" width="26" align="absmiddle" alt="SCSS"/>&nbsp;SCSS&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/css/1572B6" width="26" align="absmiddle" alt="CSS3"/>&nbsp;CSS3
+<img src="assets/stack/javascript.svg" width="116" alt="JavaScript"/>
+<img src="assets/stack/typescript.svg" width="116" alt="TypeScript"/>
+<img src="assets/stack/react.svg" width="116" alt="React"/>
+<img src="assets/stack/angular.svg" width="116" alt="Angular"/>
+<img src="assets/stack/tailwindcss.svg" width="116" alt="Tailwind CSS"/>
+<img src="assets/stack/sass.svg" width="116" alt="SCSS"/>
+<img src="assets/stack/css.svg" width="116" alt="CSS3"/>
 </p>
 
 <br/>
@@ -69,11 +69,11 @@ Worked on:
 <h4 align="center">BACKEND</h4>
 
 <p align="center">
-<img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="26" align="absmiddle" alt="Node.js"/>&nbsp;Node.js&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/express/000000/FFFFFF" width="26" align="absmiddle" alt="Express"/>&nbsp;Express&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/dotnet/512BD4" width="26" align="absmiddle" alt=".NET Core"/>&nbsp;.NET&nbsp;Core&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/firebase/FFCA28" width="26" align="absmiddle" alt="Firebase"/>&nbsp;Firebase&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/mongodb/47A248" width="26" align="absmiddle" alt="MongoDB"/>&nbsp;MongoDB
+<img src="assets/stack/nodedotjs.svg" width="116" alt="Node.js"/>
+<img src="assets/stack/express.svg" width="116" alt="Express"/>
+<img src="assets/stack/dotnet.svg" width="116" alt=".NET Core"/>
+<img src="assets/stack/firebase.svg" width="116" alt="Firebase"/>
+<img src="assets/stack/mongodb.svg" width="116" alt="MongoDB"/>
 </p>
 
 <br/>
@@ -81,64 +81,28 @@ Worked on:
 <h4 align="center">TOOLS & SERVICES</h4>
 
 <p align="center">
-<img src="https://cdn.simpleicons.org/git/F05032" width="26" align="absmiddle" alt="Git"/>&nbsp;Git&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/github/181717/FFFFFF" width="26" align="absmiddle" alt="GitHub"/>&nbsp;GitHub&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vercel/000000/FFFFFF" width="26" align="absmiddle" alt="Vercel"/>&nbsp;Vercel&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/docker/2496ED" width="26" align="absmiddle" alt="Docker"/>&nbsp;Docker&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/cloudflare/F38020" width="26" align="absmiddle" alt="Cloudflare"/>&nbsp;Cloudflare&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/render/46E3B7" width="26" align="absmiddle" alt="Render"/>&nbsp;Render&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/resend/000000/FFFFFF" width="26" align="absmiddle" alt="Resend"/>&nbsp;Resend
+<img src="assets/stack/git.svg" width="116" alt="Git"/>
+<img src="assets/stack/github.svg" width="116" alt="GitHub"/>
+<img src="assets/stack/vercel.svg" width="116" alt="Vercel"/>
+<img src="assets/stack/docker.svg" width="116" alt="Docker"/>
+<img src="assets/stack/cloudflare.svg" width="116" alt="Cloudflare"/>
+<img src="assets/stack/render.svg" width="116" alt="Render"/>
+<img src="assets/stack/resend.svg" width="116" alt="Resend"/>
 </p>
 
 <br/>
 
 ### 🌟 Featured Projects
 
-#### 🔄 SynCompare
+<p align="center">
+<a href="https://github.com/mertsenerr/syncompare"><img src="assets/projects/syncompare.svg" width="410" alt="SynCompare: Multi-tenant (firm-based) B2B comparison and synchronization platform. Real-time cell locking with SignalR, JWT refresh stream, and multi-tenant authentication with email verification. (Angular 19, .NET 9, MongoDB, SignalR)"/></a>
+<a href="https://github.com/mertsenerr/atesocakbasi"><img src="assets/projects/atesocakbasi.svg" width="410" alt="Ateş Ocakbaşı: Real-time booking and table management system with branch-based menus, mega dropdown navigation, Leaflet maps, and GSAP animations. (Angular 19, SCSS, GSAP, Leaflet)"/></a>
+</p>
 
-Multi-tenant (firm-based) B2B comparison and synchronization platform. Real-time cell locking with SignalR, JWT refresh stream, and multi-tenant authentication with email verification.
-
-`Angular 19` · `.NET 9` · `MongoDB` · `SignalR`
-
-<a href="https://github.com/mertsenerr/syncompare">
-<img src="https://img.shields.io/badge/View%20Repository-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/>
-
-#### 🍽️ Ateş Ocakbaşı
-
-Real-time booking and table management system with branch-based menus, mega dropdown navigation, Leaflet maps, and GSAP animations.
-
-`Angular 19` · `SCSS` · `GSAP` · `Leaflet`
-
-<a href="https://github.com/mertsenerr/atesocakbasi">
-<img src="https://img.shields.io/badge/View%20Repository-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/>
-
-#### 🚗 Moviqar
-
-Premium luxury car rental platform built with Angular 19 & .NET Core 9. Features elegant dark theme, vehicle comparison, booking system, and MongoDB backend. Ultra-luxury UI inspired by Bentley & Rolls-Royce.
-
-`Angular 19` · `.NET Core 9` · `MongoDB` · `Google OAuth`
-
-<a href="https://github.com/mertsenerr/moviqar">
-<img src="https://img.shields.io/badge/View%20Repository-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/>
-
-#### 📊 ADS Danışmanlık
-
-Corporate web platform for a consulting firm, offering Turkish/English language switching.
-
-`Angular` · `TypeScript` · `SCSS`
-
-<a href="https://github.com/mertsenerr/ads">
-<img src="https://img.shields.io/badge/View%20Repository-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<p align="center">
+<a href="https://github.com/mertsenerr/moviqar"><img src="assets/projects/moviqar.svg" width="410" alt="Moviqar: Premium luxury car rental platform built with Angular 19 &amp; .NET Core 9. Features elegant dark theme, vehicle comparison, booking system, and MongoDB backend. Ultra-luxury UI inspired by Bentley &amp; Rolls-Royce. (Angular 19, .NET Core 9, MongoDB, Google OAuth)"/></a>
+<a href="https://github.com/mertsenerr/ads"><img src="assets/projects/ads.svg" width="410" alt="ADS Danışmanlık: Corporate web platform for a consulting firm, offering Turkish/English language switching. (Angular, TypeScript, SCSS)"/></a>
+</p>
 
 <br/>
 
